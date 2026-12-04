@@ -81,4 +81,4 @@ Accordingly, calculated nominal binding affinity estimations ($K_d\text{ (app.)}
 
 ## 📄 How to Cite
 
-García Marín, J. (2026). *AutoDockAnalyzer (ADA): An Intuitive PyMOL Plugin for Streamlined Post-Docking Analysis of AutoDock and AutoDock Vina* (Version 1.6). Zenodo. https://doi.org/10.5281/zenodo.23374149
+García Marín, J. (2026). *AutoDockAnalyzer (ADA): An Intuitive PyMOL Plugin for Streamlined Post-Docking Analysis of AutoDock and AutoDock Vina* (Version 1.6). Zenodo. https://doi.org/10.5281/zenodo.24158932
