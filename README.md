@@ -43,7 +43,7 @@ ADA parses raw docking outputs directly inside PyMOL without requiring external 
 Accordingly, calculated nominal binding affinity estimations ($K_d\text{ (app.)}$ and $\text{p}K_d\text{ (app.)}$ at $298.15\text{ K}$) must be interpreted strictly as relative ranking metrics for a $1\text{ M}$ standard state ($298.15\text{ K}$, $`K_d/(1\text{ M}) = \exp(\Delta G^\circ / RT)`$) to compare docking poses relative to one another, rather than calibrated experimental constants. Clear caveat notices are embedded directly in the GUI and in the header of all exported CSV reports:
 
 ```text
-# AutoDockAnalyzer (ADA) - Results Export
+# AutoDockAnalyzer (ADA) - Results Export (Thermodynamic caveat)
 # NOTE: Docking scores and apparent Kd/pKd values (298.15 K) are nominal empirical estimations, not experimental thermodynamic free energies (Delta G) or equilibrium constants (Kd/Ki).
 # ------------------------------------------------------------------------------------------------------------------------
 ```
