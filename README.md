@@ -2,7 +2,7 @@
 
 [![Version](https://img.shields.io/badge/version-1.6-blue.svg)](https://github.com/reibag/AutoDockAnalyzer)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23374149.svg)](https://doi.org/10.5281/zenodo.23374149)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24158932.svg)](https://doi.org/10.5281/zenodo.24158932)
 
 **AutoDockAnalyzer (ADA) v1.6** is an open-source, lightweight, single-file Python 3 plugin natively integrated into PyMOL for post-docking conformational analysis, clustering, and empirical score-derived affinity evaluation of AutoDock 4 (`.dlg`) and AutoDock Vina (`.pdbqt`) simulation outputs.
 
@@ -40,7 +40,7 @@ ADA parses raw docking outputs directly inside PyMOL without requiring external 
 > **Note on Binding Affinities & Scoring:**
 > Calculated binding energies, scores, and derived apparent dissociation constants ($K_d\text{ (app.)}$ / $\text{p}K_d\text{ (app.)}$ at 298.15 K) are nominal empirical estimations provided by the respective AutoDock 4 and AutoDock Vina scoring functions. They must not be interpreted as experimental thermodynamic free energies ($\Delta G$) or rigorous biophysical equilibrium constants ($K_d / K_i$).
 
-Accordingly, calculated nominal binding affinity estimations ($K_d\text{ (app.)}$ and $\text{p}K_d\text{ (app.)}$ at $298.15\text{ K}$) must be interpreted strictly as relative ranking metrics for a $1\text{ M}$ standard state ($298.15\text{ K}$, $K_d/(1\text{ M}) = \exp(\Delta G^\circ / RT)$) to compare docking poses relative to one another, rather than calibrated experimental constants. Clear caveat notices are embedded directly in the GUI and in the header of all exported CSV reports:
+Accordingly, calculated nominal binding affinity estimations ($K_d\text{ (app.)}$ and $\text{p}K_d\text{ (app.)}$ at $298.15\text{ K}$) must be interpreted strictly as relative ranking metrics for a $1\text{ M}$ standard state ($298.15\text{ K}$, $`K_d/(1\text{ M}) = \exp(\Delta G^\circ / RT)`$) to compare docking poses relative to one another, rather than calibrated experimental constants. Clear caveat notices are embedded directly in the GUI and in the header of all exported CSV reports:
 
 ```text
 # AutoDockAnalyzer (ADA) - Results Export
@@ -55,7 +55,7 @@ Accordingly, calculated nominal binding affinity estimations ($K_d\text{ (app.)}
 | **Cluster** | Cluster ranking index. |
 | **Size** | Total number of conformations belonging to the cluster. |
 | **Best Energy** | Lowest empirical binding score in the cluster ($\text{kcal/mol}$). |
-| **Kd (app.) [M]** | Nominal apparent dissociation constant estimated from the empirical docking score for a $1\text{ M}$ standard state at $298.15\text{ K}$ ($K_d\text{ (app.)}/(1\text{ M}) = \exp(\Delta G^\circ / RT)$). |
+| **Kd (app.) [M]** | Nominal apparent dissociation constant estimated from the empirical docking score for a $1\text{ M}$ standard state at $298.15\text{ K}$ ($`K_d\text{ (app.)}/(1\text{ M}) = \exp(\Delta G^\circ / RT)`$). |
 | **pKd (app.)** | Negative base-10 logarithm of the apparent dissociation constant ($-\log_{10} K_d\text{ (app.)}$). |
 | **Mean Energy** | Intracluster mean empirical binding score ($\text{kcal/mol}$). |
 | **Energy SD** | Standard deviation of intracluster binding scores, reflecting energetic homogeneity. |
